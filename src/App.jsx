@@ -13,18 +13,18 @@ function App() {
 
       <div className="cards">
         <FeatureCard
-          title="Typography"
-          text="Using CSS Variables"
+          title="Increased Efficiency"
+          text="Streamline your workflow and save time."
         />
 
         <FeatureCard
-          title="Spacing"
-          text="Flexbox and Grid Layouts"
+          title="Improved Cooperation"
+          text="Foster teamwork and communication."
         />
 
         <FeatureCard
-          title="Responsive"
-          text="Mobile Friendly Design"
+          title="Data Security"
+          text="Ensure safety and privacy of valuable data."
         />
       </div>
     </>

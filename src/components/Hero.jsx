@@ -1,13 +1,13 @@
 function Hero() {
   return (
     <section className="hero">
-      <h1>Figma to React</h1>
+      <h1>TechVantage Solutions</h1>
 
       <p>
-        Converting designs into responsive React applications.
+        Empowering businesses with innovative solutions for success and growth.
       </p>
 
-      <button>Get Started</button>
+      <button>Start Your Free Trial</button>
     </section>
   );
 }

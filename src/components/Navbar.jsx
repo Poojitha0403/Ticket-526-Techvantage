@@ -1,12 +1,13 @@
 function Navbar() {
   return (
     <nav className="navbar">
-      <h2>My React Site</h2>
+      <h2>TechVantage</h2>
 
       <div>
-        <a href="/">Home</a>
-        <a href="/">About</a>
-        <a href="/">Contact</a>
+        <a href="/">Product</a>
+        <a href="/">Solutions</a>
+        <a href="/">Resources</a>
+        <a href="/">Pricing</a>
       </div>
     </nav>
   );
